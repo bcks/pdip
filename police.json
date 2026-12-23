@@ -1,28 +1,665 @@
 {
-  "Description": "Police Department IP Address Ranges",
+  "Description": "Police and Sheriff Department IP Address Ranges",
   "Departments": [
+    {
+      "Name": "Springfield Police Department",
+      "City": "Springfield",
+      "StateProv": "MA",
+      "Country": "US",
+      "IP4": [["4.2.176.88","4.2.176.95"]],
+      "Sources": ["https://whois.arin.net/rest/org/SPD-17/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Polk County Sheriff's Office",
+      "City": "Bartow",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["4.21.215.64","4.21.215.79"]],
+      "Sources": ["https://whois.arin.net/rest/org/PCS-173/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "West Covina Police Department",
+      "City": "West Covina",
+      "StateProv": "CA",
+      "Country": "US",
+      "IP4": [["4.22.106.56","4.22.106.63"]],
+      "Sources": ["https://whois.arin.net/rest/org/WCPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Bennettsville Police Department",
+      "City": "Bennettsville",
+      "StateProv": "SC",
+      "Country": "US",
+      "IP4": [["12.5.113.216","12.5.113.223"]],
+      "IP6": [["2001:1890:160c:ce00::","2001:1890:160c:ceff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/BPD-39/nets", "https://whois.arin.net/rest/org/BPD-38/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Westlake Police Department",
+      "City": "Westlake",
+      "StateProv": "LA",
+      "Country": "US",
+      "IP4": [["12.15.177.64","12.15.177.71"]],
+      "Sources": ["https://whois.arin.net/rest/org/WPD-57/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Tehachapi Police Department",
+      "City": "Tehachapi",
+      "StateProv": "CA",
+      "Country": "US",
+      "IP4": [["12.20.169.136","12.20.169.143"]],
+      "IP6": [["2001:1890:1673:500::","2001:1890:1673:5ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/ATP-126/nets", "https://whois.arin.net/rest/org/ATP-125/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Harris County, Georgia Sheriff's Office",
+      "City": "Hamilton",
+      "StateProv": "GA",
+      "Country": "US",
+      "IP4": [["12.21.76.112","12.21.76.119"]],
+      "IP6": [["2001:1890:15cc:b800::","2001:1890:15cc:b8ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/HCSO-5/nets", "https://whois.arin.net/rest/org/HCSO-4/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "St. Landry Parish Sheriff's Office",
+      "City": "Opelousas",
+      "StateProv": "LA",
+      "Country": "US",
+      "IP4": [["12.21.204.88","12.21.204.95"]],
+      "Sources": ["https://whois.arin.net/rest/org/SLPS-4/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Harris County, Texas Sheriff's Office",
+      "City": "Houston",
+      "StateProv": "TX",
+      "Country": "US",
+      "IP4": [["12.26.178.208","12.26.178.215"]],
+      "Sources": ["https://whois.arin.net/rest/org/HSO-26/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "St. Tammany Parish Sheriff's Office",
+      "City": "Slidell",
+      "StateProv": "LA",
+      "Country": "US",
+      "IP4": [["12.32.162.200","12.32.162.207"],["12.56.110.16","12.56.110.23"],["12.3.216.192","12.3.216.199"]],
+      "Sources": ["https://whois.arin.net/rest/org/STPSO-1/nets", "https://whois.arin.net/rest/org/STPSO-2/nets", "https://whois.arin.net/rest/org/STPSO-3/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Little Rock Police Department",
+      "City": "Little Rock",
+      "StateProv": "AR",
+      "Country": "US",
+      "IP4": [["12.33.230.160","12.33.230.167"],["12.183.200.48","12.183.200.55"]],
+      "IP6": [["2001:1890:15ea:8b00::","2001:1890:15ea:8bff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/LRPD-1/nets", "https://whois.arin.net/rest/org/LRPD-2/nets", "https://whois.arin.net/rest/org/LRPD-3/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Jasper County Sheriff's Office",
+      "City": "Jasper",
+      "StateProv": "TX",
+      "Country": "US",
+      "IP4": [["12.43.36.232","12.43.36.239"]],
+      "IP6": [["2001:1890:1355:e00::","2001:1890:1355:eff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/JCSD-7/nets", "https://whois.arin.net/rest/org/JCSD-6/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "West Feliciana Parish Sheriff's Office",
+      "City": "St. Francisville",
+      "StateProv": "LA",
+      "Country": "US",
+      "IP4": [["12.49.140.0","12.49.140.7"]],
+      "IP6": [["2001:1890:1693:400::","2001:1890:1693:4ff:ffff:ffff:ffff:ffff"],["2001:1890:1693:5000::","2001:1890:1693:50ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/WFPS-11/nets", "https://whois.arin.net/rest/org/WFPS-8/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Sunset Valley Police Department",
+      "City": "Austin",
+      "StateProv": "TX",
+      "Country": "US",
+      "IP4": [["12.70.103.40","12.70.103.47"]],
+      "IP6": [["2001:1890:1667:9900::","2001:1890:1667:99ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/SVPD-1/nets", "https://whois.arin.net/rest/org/SVPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Greenwood County Sheriff's Office",
+      "City": "Eureka",
+      "StateProv": "KS",
+      "Country": "US",
+      "IP4": [["12.70.148.184","12.70.148.191"]],
+      "IP6": [["2001:1890:1638:ef00::","2001:1890:1638:efff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/GCS-265/nets", "https://whois.arin.net/rest/org/GCS-264/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "East Baton Rouge Parish Sheriff's Office",
+      "City": "Baton Rouge",
+      "StateProv": "LA",
+      "Country": "US",
+      "IP4": [["12.97.255.8","12.97.255.15"]],
+      "Sources": ["https://whois.arin.net/rest/org/EBRPS-6/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Clark County Sheriff's Office",
+      "City": "Winchester",
+      "StateProv": "KY",
+      "Country": "US",
+      "IP4": [["12.109.105.128","12.109.105.143"]],
+      "Sources": ["https://whois.arin.net/rest/org/CCS-765/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Peach County Sheriff's Office",
+      "City": "Fort Valley",
+      "StateProv": "GA",
+      "Country": "US",
+      "IP4": [["12.131.196.240","12.131.196.255"]],
+      "IP6": [["2001:1890:14b4:7000::","2001:1890:14b4:70ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/PCSO-6/nets", "https://whois.arin.net/rest/org/PCSO-5/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Delano Police Department",
+      "City": "Delano",
+      "StateProv": "CA",
+      "Country": "US",
+      "IP4": [["12.133.92.144","12.133.92.151"]],
+      "IP6": [["2001:1890:15b0:c500::","2001:1890:15b0:c5ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/APD-61/nets", "https://whois.arin.net/rest/org/APD-62/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Nassau County Sheriff's Office",
+      "City": "Yulee",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["12.139.149.184","12.139.149.191"],["12.8.152.64","12.8.152.71"]],
+      "IP6": [["2001:1890:163e:9a00::","2001:1890:163e:9aff:ffff:ffff:ffff:ffff"],["2001:1890:167f:df00::","2001:1890:167f:dfff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/NCSO/nets", "https://whois.arin.net/rest/org/NCSO-3/nets", "https://whois.arin.net/rest/org/NCSO-1/nets", "https://whois.arin.net/rest/org/NCSO-2/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Kent County Sheriff's Office",
+      "City": "Grand Rapids",
+      "StateProv": "MI",
+      "Country": "US",
+      "IP4": [["12.164.15.88","12.164.15.95"],["12.157.134.16","12.157.134.23"]],
+      "IP6": [["2001:1890:1504:ca00::","2001:1890:1504:caff:ffff:ffff:ffff:ffff"],["2001:1890:1689:1b00::","2001:1890:1689:1bff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/KCSO-1/nets", "https://whois.arin.net/rest/org/KCSO-3/nets", "https://whois.arin.net/rest/org/KCSO/nets", "https://whois.arin.net/rest/org/KCSO-2/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false,
+      "Notes": "2001:1890:1689:1b00::/56 is registered at an address in Walled Lake, MI, outside Kent County."
+    },
+    {
+      "Name": "Jefferson County Sheriff's Office",
+      "City": "Birmingham",
+      "StateProv": "AL",
+      "Country": "US",
+      "IP4": [["12.182.152.0","12.182.152.7"]],
+      "Sources": ["https://whois.arin.net/rest/org/SCS-435/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Jefferson Davis Parish Sheriff's Office",
+      "City": "Jennings",
+      "StateProv": "LA",
+      "Country": "US",
+      "IP4": [["12.182.219.16","12.182.219.23"]],
+      "IP6": [["2001:1890:1659:1000::","2001:1890:1659:10ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/JDPS-5/nets", "https://whois.arin.net/rest/org/JDPS-3/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Arkansas State Police",
+      "City": "Little Rock",
+      "StateProv": "AR",
+      "Country": "US",
+      "IP4": [["12.184.211.184","12.184.211.191"]],
+      "Sources": ["https://whois.arin.net/rest/org/SPB-47/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": true,
+      "Notes": "Agency inferred: registered only as 'STATE POLICE BARRACKS', Little Rock, AR."
+    },
+    {
+      "Name": "Rapides Parish Sheriff's Office",
+      "City": "Alexandria",
+      "StateProv": "LA",
+      "Country": "US",
+      "IP4": [["12.189.45.16","12.189.45.23"]],
+      "Sources": ["https://whois.arin.net/rest/org/RPS-121/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Monroe County Sheriff's Office",
+      "City": "Key West",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["12.189.247.128","12.189.247.135"],["12.22.8.64","12.22.8.71"],["12.38.107.128","12.38.107.135"],["74.120.45.64","74.120.45.95"]],
+      "IP6": [["2001:1890:17a5:200::","2001:1890:17a5:2ff:ffff:ffff:ffff:ffff"],["2001:1890:17e8:b000::","2001:1890:17e8:b0ff:ffff:ffff:ffff:ffff"],["2001:1890:182d:e500::","2001:1890:182d:e5ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/MCSO-17/nets", "https://whois.arin.net/rest/org/MCSO-19/nets", "https://whois.arin.net/rest/org/MONRO-20/nets", "https://whois.arin.net/rest/org/MCSO-16/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false,
+      "Notes": "These blocks are registered at addresses in Miami, Miramar and Plantation, outside Monroe County. 74.120.45.64-95 is shared: registered to the Sheriff's Office and the South Florida HIDTA task force."
+    },
+    {
+      "Name": "Oxford Police Department",
+      "City": "Oxford",
+      "StateProv": "AL",
+      "Country": "US",
+      "IP4": [["12.200.118.176","12.200.118.183"]],
+      "IP6": [["2001:1890:167a:6900::","2001:1890:167a:69ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/OPD-8/nets", "https://whois.arin.net/rest/org/OPD-7/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Miami-Dade County Police",
+      "City": "Doral",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["12.206.105.88","12.206.105.95"]],
+      "Sources": ["https://whois.arin.net/rest/org/MDCP-4/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Santa Rosa County Sheriff's Office",
+      "City": "Milton",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["12.209.15.120","12.209.15.127"],["12.48.252.112","12.48.252.127"]],
+      "Sources": ["https://whois.arin.net/rest/org/SRS-170/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Crittenden County Sheriff's Office",
+      "City": "West Memphis",
+      "StateProv": "AR",
+      "Country": "US",
+      "IP4": [["12.210.213.48","12.210.213.55"]],
+      "Sources": ["https://whois.arin.net/rest/org/CCSD-85/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Clarksville Police Department",
+      "City": "Clarksville",
+      "StateProv": "TN",
+      "Country": "US",
+      "IP4": [["12.222.104.232","12.222.104.239"]],
+      "Sources": ["https://whois.arin.net/rest/org/CCPD-2/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Dixie County Sheriff's Office",
+      "City": "Cross City",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["12.226.190.192","12.226.190.199"]],
+      "Sources": ["https://whois.arin.net/rest/org/DCS-294/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Greenville Police Department",
+      "City": "Greenville",
+      "StateProv": "GA",
+      "Country": "US",
+      "IP4": [["12.231.6.160","12.231.6.167"]],
+      "IP6": [["2001:1890:15cd:400::","2001:1890:15cd:4ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/GPD-15/nets", "https://whois.arin.net/rest/org/GPD-14/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Indiana State Police",
+      "City": "Indianapolis",
+      "StateProv": "IN",
+      "Country": "US",
+      "IP4": [["12.238.0.240","12.238.0.247"],["12.51.184.240","12.51.184.247"]],
+      "Sources": ["https://whois.arin.net/rest/org/ISP-65/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Buffalo Valley Regional Police Department",
+      "City": "Lewisburg",
+      "StateProv": "PA",
+      "Country": "US",
+      "IP4": [["24.115.14.192","24.115.14.199"]],
+      "Sources": ["https://whois.arin.net/rest/org/BVRPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Hanover Township Police",
+      "City": "Hanover Township",
+      "StateProv": "PA",
+      "Country": "US",
+      "IP4": [["24.229.0.24","24.229.0.27"]],
+      "Sources": ["https://whois.arin.net/rest/org/HTP-39/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Milford Police Department",
+      "City": "Milford",
+      "StateProv": "PA",
+      "Country": "US",
+      "IP4": [["24.229.12.136","24.229.12.139"]],
+      "Sources": ["https://whois.arin.net/rest/org/MPD-18/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Phillipsburg Police Department",
+      "City": "Phillipsburg",
+      "StateProv": "NJ",
+      "Country": "US",
+      "IP4": [["24.229.13.44","24.229.13.47"]],
+      "Sources": ["https://whois.arin.net/rest/org/TPPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Emmaus Police Department",
+      "City": "Emmaus",
+      "StateProv": "PA",
+      "Country": "US",
+      "IP4": [["24.229.33.40","24.229.33.47"]],
+      "Sources": ["https://whois.arin.net/rest/org/EPDBH/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false,
+      "Notes": "Shared: registered as 'Emmaus Police Department / Borough Hall'."
+    },
+    {
+      "Name": "Miami Police Department",
+      "City": "Miami",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["45.73.153.88","45.73.153.95"],["170.55.45.176","170.55.45.183"]],
+      "Sources": ["https://whois.arin.net/rest/org/CMPD-4/nets", "https://whois.arin.net/rest/org/CMPD-6/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "San Miguel County Sheriff's Office",
+      "City": "Telluride",
+      "StateProv": "CO",
+      "Country": "US",
+      "IP4": [["63.145.141.48","63.145.141.55"],["72.165.142.32","72.165.142.39"]],
+      "Sources": ["https://whois.arin.net/rest/org/SMCS-15/nets", "https://whois.arin.net/rest/org/SMSO-3/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Newport Beach Police Department",
+      "City": "Newport Beach",
+      "StateProv": "CA",
+      "Country": "US",
+      "IP4": [["63.170.163.192","63.170.163.223"]],
+      "Sources": ["https://whois.arin.net/rest/org/NBPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Sunset Police Department",
+      "City": "Sunset",
+      "StateProv": "LA",
+      "Country": "US",
+      "IP4": [["63.234.112.176","63.234.112.183"]],
+      "Sources": ["https://whois.arin.net/rest/org/SPD-56/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Jackson County Sheriff's Office",
+      "City": "Marianna",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["63.236.209.104","63.236.209.111"]],
+      "Sources": ["https://whois.arin.net/rest/org/JCSO-1/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Corvallis Police Department",
+      "City": "Corvallis",
+      "StateProv": "OR",
+      "Country": "US",
+      "IP4": [["65.102.36.208","65.102.36.215"],["65.103.64.248","65.103.64.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/CPD-19/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "McCook Police Department",
+      "City": "McCook",
+      "StateProv": "NE",
+      "Country": "US",
+      "IP4": [["65.125.162.40","65.125.162.47"]],
+      "Sources": ["https://whois.arin.net/rest/org/CMPD-5/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Wakulla County Sheriff's Office",
+      "City": "Crawfordville",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["65.140.74.104","65.140.74.111"],["65.140.88.216","65.140.88.223"]],
+      "Sources": ["https://whois.arin.net/rest/org/WSO-13/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Henderson Police Department",
+      "City": "Henderson",
+      "StateProv": "NC",
+      "Country": "US",
+      "IP4": [["65.152.39.80","65.152.39.95"]],
+      "Sources": ["https://whois.arin.net/rest/org/HCPD-1/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "West Virginia State Police",
+      "City": "South Charleston",
+      "StateProv": "WV",
+      "Country": "US",
+      "IP4": [["65.242.42.176","65.242.42.183"]],
+      "Sources": ["https://whois.arin.net/rest/org/STATE-55/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Watertown Police Department",
+      "City": "Watertown",
+      "StateProv": "SD",
+      "Country": "US",
+      "IP4": [["66.115.204.112","66.115.204.127"]],
+      "Sources": ["https://whois.arin.net/rest/org/WPD-49/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Worcester County Sheriff's Office",
+      "City": "Worcester",
+      "StateProv": "MA",
+      "Country": "US",
+      "IP4": [["66.152.216.0","66.152.216.7"]],
+      "Sources": ["https://whois.arin.net/rest/org/WORCE/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Shelby County Sheriff's Office",
+      "City": "Memphis",
+      "StateProv": "TN",
+      "Country": "US",
+      "IP4": [["66.162.22.120","66.162.22.127"],["66.193.233.144","66.193.233.159"]],
+      "Sources": ["https://whois.arin.net/rest/org/SCSD-10/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Bates County Sheriff's Office",
+      "City": "Butler",
+      "StateProv": "MO",
+      "Country": "US",
+      "IP4": [["67.130.251.16","67.130.251.31"]],
+      "Sources": ["https://whois.arin.net/rest/org/BCSM/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Charlotte County Sheriff's Office",
+      "City": "Punta Gorda",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["67.238.62.112","67.238.62.119"],["76.7.92.136","76.7.92.143"],["199.245.71.0","199.245.71.255"],["63.151.38.192","63.151.38.199"],["45.42.57.32","45.42.57.39"],["45.73.151.96","45.73.151.127"]],
+      "Sources": ["https://whois.arin.net/rest/org/CCSO-14/nets", "https://whois.arin.net/rest/org/CCSO-16/nets", "https://whois.arin.net/rest/org/CCSO-3/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Queen Creek Police Department",
+      "City": "Queen Creek",
+      "StateProv": "AZ",
+      "Country": "US",
+      "IP4": [["69.48.209.0","69.48.209.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/QCPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Okeechobee County Sheriff's Office",
+      "City": "Okeechobee",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["72.164.249.240","72.164.249.255"],["72.165.128.160","72.165.128.175"],["72.166.57.32","72.166.57.63"],["209.26.191.128","209.26.191.159"],["74.5.231.216","74.5.231.223"]],
+      "Sources": ["https://whois.arin.net/rest/org/OCS-96/nets", "https://whois.arin.net/rest/org/OCSD-2/nets", "https://whois.arin.net/rest/org/OCSO-2/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
     {
       "Name": "Oakland Police Department",
       "City": "Oakland",
-      "StateProv": "California",
+      "StateProv": "NJ",
       "Country": "US",
       "IP4": [["96.57.144.128","96.57.144.135"]],
-      "Sources": ["http://whois.arin.net/rest/customer/C02905561"]
+      "Sources": ["https://whois.arin.net/rest/customer/C08219817"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Essex County Sheriff's Office",
+      "City": "Newark",
+      "StateProv": "NJ",
+      "Country": "US",
+      "IP4": [["104.37.208.160","104.37.208.191"]],
+      "Sources": ["https://whois.arin.net/rest/org/ECSD-5/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Randall County Sheriff's Office",
+      "City": "Amarillo",
+      "StateProv": "TX",
+      "Country": "US",
+      "IP4": [["104.224.0.0","104.224.0.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/RCSO/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Bangkok Province Police",
       "StateProv": "Bangkok",
       "Country": "TH",
       "IP4": [["118.174.44.152","118.174.44.155"]],
-      "Sources": ["http://wq.apnic.net/apnic-bin/whois.pl"]
+      "Sources": ["https://rdap.apnic.net/ip/118.174.44.152"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
-      "Name": "Royal Canadian Mounted Police",
-      "City": "Ottawa",
-      "StateProv": "ON",
-      "Country": "CA",
-      "IP4": [["142.72.0.0","142.72.255.255"],["142.235.0.0","142.235.255.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/142.72.0.0-142.72.255.255","http://www.tcpiputils.com/browse/ip-address/142.235.0.0-142.235.255.255"]
+      "Name": "Orange County, California Sheriff's Department",
+      "City": "Santa Ana",
+      "StateProv": "CA",
+      "Country": "US",
+      "IP4": [["136.175.240.0","136.175.240.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/OCSD-8/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Palm Beach County Sheriff's Office",
+      "City": "West Palm Beach",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["139.64.204.0","139.64.205.255"],["205.167.198.0","205.167.199.255"],["12.186.94.168","12.186.94.175"],["12.186.94.192","12.186.94.199"]],
+      "IP6": [["2620:85:6000::","2620:85:6000:ffff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/PBCSO-5/nets", "https://whois.arin.net/rest/org/PBCSO-1/nets", "https://whois.arin.net/rest/org/PBCSO-2/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Volusia Sheriff's Office",
+      "City": "DeLand",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["141.193.24.0","141.193.24.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/VSO-9/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Los Angeles County Sheriff's Department",
+      "City": "Norwalk",
+      "StateProv": "CA",
+      "Country": "US",
+      "IP4": [["146.233.0.0","146.233.255.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/LASD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Toronto Police Service",
@@ -30,7 +667,9 @@
       "StateProv": "ON",
       "Country": "CA",
       "IP4": [["148.117.0.0","148.117.255.255"],["159.6.0.0","159.6.255.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/148.117.0.0-148.117.255.255","http://www.tcpiputils.com/browse/ip-address/159.6.0.0-159.6.255.255"]
+      "Sources": ["https://whois.arin.net/rest/org/MTPF/nets", "https://whois.arin.net/rest/org/MTP/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Baltimore City Police",
@@ -38,7 +677,9 @@
       "StateProv": "MD",
       "Country": "US",
       "IP4": [["151.196.145.0","151.196.145.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/151.196.145.0-151.196.145.255"]
+      "Sources": ["https://whois.arin.net/rest/net/NET-151-196-145-0-1"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Western Australia Police",
@@ -46,14 +687,82 @@
       "StateProv": "WA",
       "Country": "AU",
       "IP4": [["165.187.0.0","165.187.255.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/165.187.0.0-165.187.255.255"]
+      "Sources": ["https://rdap.apnic.net/ip/165.187.0.0"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "San Marcos Police Department",
+      "City": "San Marcos",
+      "StateProv": "TX",
+      "Country": "US",
+      "IP4": [["170.39.7.0","170.39.7.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/SMPD-2/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Sarasota Police Department",
+      "City": "Sarasota",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["170.55.25.184","170.55.25.191"]],
+      "Sources": ["https://whois.arin.net/rest/org/CSPD-1/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Collier County Sheriff's Office",
+      "City": "Naples",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["172.82.28.0","172.82.31.255"],["67.238.56.0","67.238.56.255"],["67.239.253.144","67.239.253.151"],["65.115.159.80","65.115.159.95"],["65.140.59.32","65.140.59.39"],["170.55.41.208","170.55.41.223"],["204.98.240.40","204.98.240.47"]],
+      "IP6": [["2620:7:e000::","2620:7:e000:ffff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/COLLI-77/nets", "https://whois.arin.net/rest/org/CCS-938/nets", "https://whois.arin.net/rest/org/CCSO-12/nets", "https://whois.arin.net/rest/org/CCSO-13/nets", "https://whois.arin.net/rest/org/CCSO-4/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Seattle Police Department",
+      "City": "Seattle",
+      "StateProv": "WA",
+      "Country": "US",
+      "IP4": [["173.160.132.128","173.160.132.135"]],
+      "Sources": ["https://whois.arin.net/rest/net/NET-173-160-132-128-1"],
+      "Verified": "2026-12-23",
+      "Inferred": true,
+      "Notes": "Comcast customer record 'POLICE SEATTLE', last updated 2013. Location inferred from the parent network."
+    },
+    {
+      "Name": "Boston Police Department",
+      "City": "Boston",
+      "StateProv": "MA",
+      "Country": "US",
+      "IP4": [["173.162.229.144","173.162.229.151"]],
+      "Sources": ["https://whois.arin.net/rest/net/NET-173-162-229-144-1"],
+      "Verified": "2026-12-23",
+      "Inferred": true,
+      "Notes": "Comcast customer record 'BOSTON POLICE', last updated 2013. Location inferred from the parent network."
+    },
+    {
+      "Name": "Green County Sheriff's Office",
+      "City": "Monroe",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["184.60.103.48","184.60.103.55"]],
+      "Sources": ["https://whois.arin.net/rest/org/GSO-5/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": true,
+      "Notes": "County inferred: registered as 'GR CO SHERIFF'S OFFICE', Monroe, WI, the Green County seat."
     },
     {
       "Name": "Albania State Police",
       "City": "Tirane",
-      "Country": "AU",
+      "Country": "AL",
       "IP4": [["185.71.180.0","185.71.183.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/185.71.180.0-185.71.183.255"]
+      "Sources": ["https://rdap.db.ripe.net/ip/185.71.180.0"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Rhode Island State Police",
@@ -61,7 +770,31 @@
       "StateProv": "RI",
       "Country": "US",
       "IP4": [["192.40.244.0","192.40.244.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/192.40.244.0-192.40.244.255"]
+      "Sources": ["https://whois.arin.net/rest/org/RISP-1/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "United States Capitol Police",
+      "City": "Washington",
+      "StateProv": "DC",
+      "Country": "US",
+      "IP4": [["192.42.110.0","192.42.110.255"],["65.156.189.80","65.156.189.87"],["67.129.208.24","67.129.208.31"],["67.130.51.152","67.130.51.159"]],
+      "IP6": [["2001:428:3001:104::","2001:428:3001:104:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/USCP-15/nets", "https://whois.arin.net/rest/org/USCPU/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false,
+      "Notes": "The blocks under org USCPU are registered as 'U S CAPITAL POLICE USCP' in Williamsburg, VA."
+    },
+    {
+      "Name": "Kansas City, Missouri Police Department",
+      "City": "Kansas City",
+      "StateProv": "MO",
+      "Country": "US",
+      "IP4": [["192.54.81.0","192.54.81.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/BPCKCM/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Niles Police Department",
@@ -69,21 +802,29 @@
       "StateProv": "IL",
       "Country": "US",
       "IP4": [["192.190.244.0","192.190.244.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/192.190.244.0-192.190.244.255"]
+      "Sources": ["https://whois.arin.net/rest/org/NPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
-      "Name": "Merseyside Police",
-      "City": "Liverpool",
-      "Country": "UK",
-      "IP4": [["194.36.32.0","194.36.47.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/194.36.32.0-194.36.47.255"]
+      "Name": "El Cajon Police Department",
+      "City": "El Cajon",
+      "StateProv": "CA",
+      "Country": "US",
+      "IP4": [["198.22.177.0","198.22.177.255"],["205.167.244.0","205.167.245.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/ECPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
-      "Name": "North Yorkshire Police",
-      "City": "Northallerton",
-      "Country": "UK",
-      "IP4": [["194.62.128.0","194.62.143.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/194.62.128.0-194.62.143.255"]
+      "Name": "Jefferson Parish Sheriff's Office",
+      "City": "Harvey",
+      "StateProv": "LA",
+      "Country": "US",
+      "IP4": [["198.62.216.0","198.62.216.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/JPSO/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Hialeah Police Department",
@@ -91,23 +832,51 @@
       "StateProv": "FL",
       "Country": "US",
       "IP4": [["198.90.16.0","198.90.19.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/198.90.16.0-198.90.19.255"]
+      "Sources": ["https://whois.arin.net/rest/org/HPD-1/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
-      "Name": "El Cajon Police Department",
-      "City": "El Cajon",
-      "StateProv": "CA",
+      "Name": "Manistee County Sheriff's Office",
+      "City": "Manistee",
+      "StateProv": "MI",
       "Country": "US",
-      "IP4": [["198.22.177.0","198.22.177.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/198.22.177.0-198.22.177.255"]
+      "IP4": [["198.108.193.56","198.108.193.63"]],
+      "Sources": ["https://whois.arin.net/rest/org/MCCSO/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false,
+      "Notes": "Shared: registered as 'Manistee County Courthouse & Sheriff's Office'."
     },
     {
-      "Name": "Los Gatos Police Department",
-      "City": "Los Gatos",
-      "StateProv": "CA",
+      "Name": "Hillsborough County Sheriff's Office",
+      "City": "Tampa",
+      "StateProv": "FL",
       "Country": "US",
-      "IP4": [["198.203.186.0","198.203.187.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/198.203.186.0-198.203.187.255"]
+      "IP4": [["198.135.199.0","198.135.199.255"],["198.199.16.0","198.199.31.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/HCSO/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Elk Grove Village Police Department",
+      "City": "Elk Grove Village",
+      "StateProv": "IL",
+      "Country": "US",
+      "IP4": [["198.185.210.0","198.185.210.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/EGVPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Broward Sheriff's Office",
+      "City": "Fort Lauderdale",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["198.202.25.0","198.202.25.255"],["12.26.94.48","12.26.94.55"],["12.176.34.32","12.176.34.39"],["12.176.35.48","12.176.35.55"],["12.164.124.8","12.164.124.15"],["12.106.105.64","12.106.105.127"],["12.195.124.96","12.195.124.103"],["12.195.124.88","12.195.124.95"],["12.195.125.48","12.195.125.55"],["12.155.61.240","12.155.61.247"],["12.195.126.240","12.195.126.247"],["12.108.234.128","12.108.234.135"],["12.192.27.192","12.192.27.199"],["12.239.166.48","12.239.166.55"],["12.176.33.240","12.176.33.247"],["12.25.83.128","12.25.83.191"],["12.148.168.32","12.148.168.63"],["12.25.183.128","12.25.183.159"]],
+      "IP6": [["2001:1890:1c12:4b00::","2001:1890:1c12:4bff:ffff:ffff:ffff:ffff"],["2001:1890:1c12:4c00::","2001:1890:1c12:4cff:ffff:ffff:ffff:ffff"],["2001:1890:1c12:4d00::","2001:1890:1c12:4dff:ffff:ffff:ffff:ffff"],["2001:1890:1c12:4a00::","2001:1890:1c12:4aff:ffff:ffff:ffff:ffff"],["2001:1890:1c12:4f00::","2001:1890:1c12:4fff:ffff:ffff:ffff:ffff"],["2001:1890:1c12:4e00::","2001:1890:1c12:4eff:ffff:ffff:ffff:ffff"],["2001:1890:1425:7c00::","2001:1890:1425:7cff:ffff:ffff:ffff:ffff"],["2001:1890:1425:7e00::","2001:1890:1425:7eff:ffff:ffff:ffff:ffff"],["2001:1890:1382:c000::","2001:1890:1382:c0ff:ffff:ffff:ffff:ffff"],["2001:1890:1382:c400::","2001:1890:1382:c4ff:ffff:ffff:ffff:ffff"],["2001:1890:1382:c100::","2001:1890:1382:c1ff:ffff:ffff:ffff:ffff"],["2001:1890:1382:c200::","2001:1890:1382:c2ff:ffff:ffff:ffff:ffff"],["2001:1890:1412:800::","2001:1890:1412:8ff:ffff:ffff:ffff:ffff"],["2001:1890:1412:f00::","2001:1890:1412:fff:ffff:ffff:ffff:ffff"],["2001:1890:1412:3e00::","2001:1890:1412:3eff:ffff:ffff:ffff:ffff"],["2001:1890:1425:8f00::","2001:1890:1425:8fff:ffff:ffff:ffff:ffff"],["2001:1890:1412:7e00::","2001:1890:1412:7eff:ffff:ffff:ffff:ffff"],["2001:1890:1412:7f00::","2001:1890:1412:7fff:ffff:ffff:ffff:ffff"],["2001:1890:1329:df00::","2001:1890:1329:dfff:ffff:ffff:ffff:ffff"],["2001:1890:1412:f600::","2001:1890:1412:f6ff:ffff:ffff:ffff:ffff"],["2001:1890:163c:2300::","2001:1890:163c:23ff:ffff:ffff:ffff:ffff"],["2001:1890:166a:af00::","2001:1890:166a:afff:ffff:ffff:ffff:ffff"],["2001:1890:16ff:3400::","2001:1890:16ff:34ff:ffff:ffff:ffff:ffff"],["2001:1890:1412:f700::","2001:1890:1412:f7ff:ffff:ffff:ffff:ffff"],["2001:1890:177c:2500::","2001:1890:177c:25ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/BSO-61/nets", "https://whois.arin.net/rest/org/BSO-10/nets", "https://whois.arin.net/rest/org/BSO-12/nets", "https://whois.arin.net/rest/org/BSO-20/nets", "https://whois.arin.net/rest/org/BSO-21/nets", "https://whois.arin.net/rest/org/BSO-27/nets", "https://whois.arin.net/rest/org/BSO-30/nets", "https://whois.arin.net/rest/org/BSO-31/nets", "https://whois.arin.net/rest/org/BSO-32/nets", "https://whois.arin.net/rest/org/BSO-34/nets", "https://whois.arin.net/rest/org/BSO-37/nets", "https://whois.arin.net/rest/org/BSO-42/nets", "https://whois.arin.net/rest/org/BSO-48/nets", "https://whois.arin.net/rest/org/BSO-56/nets", "https://whois.arin.net/rest/org/BSO-57/nets", "https://whois.arin.net/rest/org/BSO-59/nets", "https://whois.arin.net/rest/org/BSO-60/nets", "https://whois.arin.net/rest/org/BSO-4/nets", "https://whois.arin.net/rest/org/BSO-5/nets", "https://whois.arin.net/rest/org/BSO-6/nets", "https://whois.arin.net/rest/org/BSO-7/nets", "https://whois.arin.net/rest/org/BSO-8/nets", "https://whois.arin.net/rest/org/BSO-9/nets", "https://whois.arin.net/rest/org/BSO-18/nets", "https://whois.arin.net/rest/org/BSO-19/nets", "https://whois.arin.net/rest/org/BSO-23/nets", "https://whois.arin.net/rest/org/BSO-24/nets", "https://whois.arin.net/rest/org/BSO-25/nets", "https://whois.arin.net/rest/org/BSO-26/nets", "https://whois.arin.net/rest/org/BSO-28/nets", "https://whois.arin.net/rest/org/BSO-29/nets", "https://whois.arin.net/rest/org/BSO-33/nets", "https://whois.arin.net/rest/org/BSO-35/nets", "https://whois.arin.net/rest/org/BSO-38/nets", "https://whois.arin.net/rest/org/BSO-39/nets", "https://whois.arin.net/rest/org/BSO-40/nets", "https://whois.arin.net/rest/org/BSO-41/nets", "https://whois.arin.net/rest/org/BSO-58/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Lansing Police Department",
@@ -115,23 +884,9 @@
       "StateProv": "MI",
       "Country": "US",
       "IP4": [["198.204.124.0","198.204.124.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/198.204.124.0-198.204.124.255"]
-    },
-    {
-      "Name": "Cook County Sheriffs Police",
-      "City": "Maywood",
-      "StateProv": "IL",
-      "Country": "US",
-      "IP4": [["198.185.211.0","198.185.211.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/198.185.211.0-198.185.211.255"]
-    },
-    {
-      "Name": "United States Capitol Police",
-      "City": "Washington",
-      "StateProv": "DC",
-      "Country": "US",
-      "IP4": [["192.42.110.0","192.42.110.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/192.42.110.0-192.42.110.255"]
+      "Sources": ["https://whois.arin.net/rest/org/LPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Virginia State Police",
@@ -139,15 +894,41 @@
       "StateProv": "VA",
       "Country": "US",
       "IP4": [["199.101.220.0","199.101.223.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/199.101.220.0-199.101.223.255"]
+      "Sources": ["https://whois.arin.net/rest/org/VSP-20/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "San Diego County Sheriff's Office",
+      "City": "San Diego",
+      "StateProv": "CA",
+      "Country": "US",
+      "IP4": [["199.106.18.0","199.106.19.255"],["12.46.194.136","12.46.194.143"],["192.26.146.0","192.26.146.255"],["204.19.244.0","204.19.244.255"]],
+      "IP6": [["2001:1890:14bd:ec00::","2001:1890:14bd:ecff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/CCSDCSD/nets", "https://whois.arin.net/rest/org/CSDS-11/nets", "https://whois.arin.net/rest/org/SDCSD-1/nets", "https://whois.arin.net/rest/org/CSDS-12/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": true,
+      "Notes": "Partly inferred: 192.26.146.0/24 and 204.19.244.0/24 are registered only as 'SDSO', at the same street address as the Sheriff's Department record. The other ranges name the department."
+    },
+    {
+      "Name": "Nevada County Sheriff's Office",
+      "City": "Prescott",
+      "StateProv": "AR",
+      "Country": "US",
+      "IP4": [["199.117.253.88","199.117.253.95"]],
+      "Sources": ["https://whois.arin.net/rest/org/NCSO-5/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Las Vegas Metropolitan Police Department",
       "City": "Las Vegas",
       "StateProv": "NV",
       "Country": "US",
-      "IP4": [["199.164.141.0","199.164.142.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/199.164.141.0-199.164.141.255"]
+      "IP4": [["199.164.141.0","199.164.142.255"],["206.223.11.0","206.223.11.255"],["65.117.179.88","65.117.179.95"],["63.159.157.32","63.159.157.39"],["63.238.5.32","63.238.5.39"],["65.153.215.120","65.153.215.127"],["65.154.217.248","65.154.217.255"],["65.154.217.96","65.154.217.103"],["65.154.117.96","65.154.117.111"]],
+      "Sources": ["https://whois.arin.net/rest/org/LVMPD/nets", "https://whois.arin.net/rest/org/LVMPD-1/nets", "https://whois.arin.net/rest/org/LVMPD-3/nets", "https://whois.arin.net/rest/org/LVMP-1/nets", "https://whois.arin.net/rest/org/LVMP-2/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Albany, New York Police Department",
@@ -155,7 +936,9 @@
       "StateProv": "NY",
       "Country": "US",
       "IP4": [["199.254.244.0","199.254.244.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/199.254.244.0-199.254.244.255"]
+      "Sources": ["https://whois.arin.net/rest/org/ANYPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Town of Colonie Police Department",
@@ -163,31 +946,460 @@
       "StateProv": "NY",
       "Country": "US",
       "IP4": [["199.254.253.0","199.254.253.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/199.254.253.0-199.254.253.255"]
+      "Sources": ["https://whois.arin.net/rest/org/TCPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Australian Federal Police",
-      "City": "Melbourne",
-      "StateProv": "Victoria",
+      "City": "Canberra",
+      "StateProv": "ACT",
       "Country": "AU",
       "IP4": [["202.12.119.0","202.12.119.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/202.12.119.0-202.12.119.255"]
+      "Sources": ["https://rdap.apnic.net/ip/202.12.119.0"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Victoria Police",
       "City": "Melbourne",
       "StateProv": "Victoria",
       "Country": "AU",
-      "IP4": [["203.16.216.0","203.16.223.255"],["203.25.230.0","203.25.231.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/203.16.216.0-203.16.223.255","http://www.tcpiputils.com/browse/ip-address/203.25.230.0-203.25.231.255"]
+      "IP4": [["203.25.230.0","203.25.231.255"]],
+      "Sources": ["https://rdap.apnic.net/ip/203.25.230.0"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Guilderland Police Department",
+      "City": "Guilderland",
+      "StateProv": "NY",
+      "Country": "US",
+      "IP4": [["204.27.152.0","204.27.152.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/GNYPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Greenfield Police Department",
+      "City": "Greenfield",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.75.136.0","204.75.136.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/CGDP/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Shorewood Police Department",
+      "City": "Shorewood",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.75.213.0","204.75.213.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/SPD-1/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Fox Point Police Department",
+      "City": "Milwaukee",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.75.215.0","204.75.215.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/FPPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Oak Creek Police Department",
+      "City": "Oak Creek",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.75.216.0","204.75.216.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/COCPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "St. Francis Police Department",
+      "City": "St. Francis",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.75.217.0","204.75.217.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/CSFPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Hartland Police Department",
+      "City": "Hartland",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.75.218.0","204.75.218.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/VHPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Fort Atkinson Police Department",
+      "City": "Fort Atkinson",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.75.219.0","204.75.219.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/CFAPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "River Hills Police Department",
+      "City": "River Hills",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.75.221.0","204.75.221.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/VRHPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Brown Deer Police Department",
+      "City": "Brown Deer",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.75.223.0","204.75.223.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/VBDPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Rusk County Sheriff's Office",
+      "City": "Ladysmith",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.75.224.0","204.75.224.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/OSRC/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Greendale Police Department",
+      "City": "Greendale",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.75.225.0","204.75.225.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/VGPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Cudahy Police Department",
+      "City": "Cudahy",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.75.227.0","204.75.227.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/CCPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Franklin Police Department",
+      "City": "Franklin",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.75.246.0","204.75.246.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/FPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Lee County Sheriff's Office",
+      "City": "Fort Myers",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["204.80.195.0","204.80.195.255"],["74.120.45.96","74.120.45.127"]],
+      "Sources": ["https://whois.arin.net/rest/org/LCSO/nets", "https://whois.arin.net/rest/org/LCSO-5/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Seminole County Sheriff's Office",
+      "City": "Sanford",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["204.87.159.0","204.87.159.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/SCSO/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "West Allis Police Department",
+      "City": "West Allis",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.107.158.0","204.107.158.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/WAPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "West Milwaukee Police Department",
+      "City": "West Milwaukee",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.107.159.0","204.107.159.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/WMPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Glendale Police Department",
+      "City": "Glendale",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.107.160.0","204.107.160.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/GPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Whitefish Bay Police Department",
+      "City": "Whitefish Bay",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.107.161.0","204.107.161.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/WBPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Mukwonago Police Department",
+      "City": "Mukwonago",
+      "StateProv": "WI",
+      "Country": "US",
+      "IP4": [["204.107.203.0","204.107.203.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/MPD-1/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Nassau County Police Department",
+      "City": "Mineola",
+      "StateProv": "NY",
+      "Country": "US",
+      "IP4": [["204.114.0.0","204.114.8.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/NCPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "St. Petersburg Police Department",
+      "City": "St. Petersburg",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["204.152.16.0","204.152.17.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/SPPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Wilkes-Barre Police Department",
+      "City": "Wilkes-Barre",
+      "StateProv": "PA",
+      "Country": "US",
+      "IP4": [["204.186.243.48","204.186.243.55"]],
+      "Sources": ["https://whois.arin.net/rest/org/WCHEPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false,
+      "Notes": "Shared: registered as 'Wilkes-Barre City Hall - Ethernet (Police Department)'."
+    },
+    {
+      "Name": "Pocono Mountain Regional Police",
+      "City": "Pocono Summit",
+      "StateProv": "PA",
+      "Country": "US",
+      "IP4": [["204.186.247.236","204.186.247.239"],["204.186.243.112","204.186.243.119"]],
+      "Sources": ["https://whois.arin.net/rest/org/PMRP-2/nets", "https://whois.arin.net/rest/org/PMRP-3/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Putnam County Sheriff's Office",
+      "City": "Palatka",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["204.238.146.0","204.238.146.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/PCSO/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "DuPage County Sheriff's Office",
+      "City": "Wheaton",
+      "StateProv": "IL",
+      "Country": "US",
+      "IP4": [["205.142.220.0","205.142.223.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/DSO-1/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Manatee County Sheriff's Office",
+      "City": "Bradenton",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["205.159.108.0","205.159.108.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/MCSO/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Dubuque Police Department",
+      "City": "Dubuque",
+      "StateProv": "IA",
+      "Country": "US",
+      "IP4": [["205.159.188.0","205.159.188.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/DPD-1/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Oceanside Police Department",
+      "City": "Oceanside",
+      "StateProv": "CA",
+      "Country": "US",
+      "IP4": [["205.166.16.0","205.166.16.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/OPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Hamilton County Sheriff's Office",
+      "City": "Cincinnati",
+      "StateProv": "OH",
+      "Country": "US",
+      "IP4": [["205.167.192.0","205.167.193.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/HCSD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Bridgewater Police Department",
+      "City": "Bridgewater",
+      "StateProv": "NJ",
+      "Country": "US",
+      "IP4": [["206.197.113.0","206.197.113.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/BPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Orange County, Florida Sheriff's Office",
+      "City": "Orlando",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["206.197.242.0","206.197.242.255"],["209.26.253.0","209.26.253.255"],["209.26.254.0","209.26.254.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/OCSO/nets", "https://whois.arin.net/rest/org/OCSO-6/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "New York City Police Department",
       "City": "New York",
       "StateProv": "NY",
       "Country": "US",
-      "IP4": [["206.212.184.0","206.212.191.255"]],
-      "Sources": ["http://www.tcpiputils.com/browse/ip-address/206.212.184.0-206.212.191.255"]
+      "IP4": [["206.212.128.0","206.212.191.255"],["108.176.39.36","108.176.39.39"],["172.254.222.152","172.254.222.155"]],
+      "Sources": ["https://whois.arin.net/rest/org/NYCPD/nets", "https://whois.arin.net/rest/net/NET-108-176-39-36-1", "https://whois.arin.net/rest/net/NET-172-254-222-152-1"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "El Paso County Sheriff's Office",
+      "City": "Colorado Springs",
+      "StateProv": "CO",
+      "Country": "US",
+      "IP4": [["207.109.165.128","207.109.165.135"]],
+      "Sources": ["https://whois.arin.net/rest/org/EPCS-2/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Pima County Sheriff's Office",
+      "City": "Tucson",
+      "StateProv": "AZ",
+      "Country": "US",
+      "IP4": [["207.201.209.144","207.201.209.159"]],
+      "Sources": ["https://whois.arin.net/rest/org/PCSO-1/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Codington County Sheriff's Office",
+      "City": "Watertown",
+      "StateProv": "SD",
+      "Country": "US",
+      "IP4": [["208.53.242.0","208.53.242.7"]],
+      "Sources": ["https://whois.arin.net/rest/org/CCS-992/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Caddo Parish Sheriff's Office",
+      "City": "Shreveport",
+      "StateProv": "LA",
+      "Country": "US",
+      "IP4": [["208.242.79.144","208.242.79.159"]],
+      "Sources": ["https://whois.arin.net/rest/org/CSD-18/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Lake County Sheriff's Office",
+      "City": "Tavares",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["209.26.202.240","209.26.202.247"],["65.154.219.232","65.154.219.239"]],
+      "Sources": ["https://whois.arin.net/rest/org/LCSO-4/nets", "https://whois.arin.net/rest/org/LCSSO/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Rockdale County Sheriff's Office",
+      "City": "Conyers",
+      "StateProv": "GA",
+      "Country": "US",
+      "IP4": [["209.65.131.32","209.65.131.39"]],
+      "Sources": ["https://whois.arin.net/rest/org/RSO-5/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Enumclaw Police Department",
+      "City": "Enumclaw",
+      "StateProv": "WA",
+      "Country": "US",
+      "IP4": [["209.74.211.0","209.74.211.31"]],
+      "Sources": ["https://whois.arin.net/rest/org/CEPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Huntington Beach Police Department",
+      "City": "Huntington Beach",
+      "StateProv": "CA",
+      "Country": "US",
+      "IP4": [["209.144.222.232","209.144.222.239"]],
+      "Sources": ["https://whois.arin.net/rest/org/HBPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Jacksonville Sheriff's Office",
+      "City": "Jacksonville",
+      "StateProv": "FL",
+      "Country": "US",
+      "IP4": [["216.9.208.0","216.9.223.255"]],
+      "Sources": ["https://whois.arin.net/rest/org/OSCJF/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Baoding Police Office",
@@ -195,7 +1407,9 @@
       "StateProv": "Hebei",
       "Country": "CN",
       "IP4": [["218.12.95.192","218.12.95.199"]],
-      "Sources": ["http://wq.apnic.net/apnic-bin/whois.pl"]
+      "Sources": ["https://rdap.apnic.net/ip/218.12.95.192"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Hangzhou Police Bureau",
@@ -203,7 +1417,9 @@
       "StateProv": "Zhejiang",
       "Country": "CN",
       "IP4": [["218.108.16.176","218.108.16.183"]],
-      "Sources": ["http://wq.apnic.net/apnic-bin/whois.pl"]
+      "Sources": ["https://rdap.apnic.net/ip/218.108.16.176"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     },
     {
       "Name": "Wuhan City Police",
@@ -211,7 +1427,119 @@
       "StateProv": "Hubei",
       "Country": "CN",
       "IP4": [["220.249.99.96","220.249.99.111"]],
-      "Sources": ["http://wq.apnic.net/apnic-bin/whois.pl"]
+      "Sources": ["https://rdap.apnic.net/ip/220.249.99.96"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Lisbon Police Department",
+      "City": "Lisbon",
+      "StateProv": "OH",
+      "Country": "US",
+      "IP6": [["2001:1890:121d:a900::","2001:1890:121d:a9ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/LPD-14/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Euclid Police Department",
+      "City": "Euclid",
+      "StateProv": "OH",
+      "Country": "US",
+      "IP6": [["2001:1890:1230:7a00::","2001:1890:1230:7aff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/ECPD-2/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Lander County Sheriff's Office",
+      "City": "Battle Mountain",
+      "StateProv": "NV",
+      "Country": "US",
+      "IP6": [["2001:1890:126d:300::","2001:1890:126d:3ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/LCSOK/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Huron Police Department",
+      "City": "Huron",
+      "StateProv": "CA",
+      "Country": "US",
+      "IP6": [["2001:1890:131e:9200::","2001:1890:131e:92ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/HPD-3/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "St. Gabriel Police Department",
+      "City": "St. Gabriel",
+      "StateProv": "LA",
+      "Country": "US",
+      "IP6": [["2001:1890:1361:b000::","2001:1890:1361:b0ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/SGPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "South River Police Department",
+      "City": "South River",
+      "StateProv": "NJ",
+      "Country": "US",
+      "IP6": [["2001:1890:1399:4e00::","2001:1890:1399:4eff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/SRPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Concordia Police Department",
+      "City": "Concordia",
+      "StateProv": "KS",
+      "Country": "US",
+      "IP6": [["2001:1890:14af:300::","2001:1890:14af:3ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/CPD-46/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Terrebonne Parish Sheriff's Office",
+      "City": "Houma",
+      "StateProv": "LA",
+      "Country": "US",
+      "IP6": [["2001:1890:14bb:6200::","2001:1890:14bb:62ff:ffff:ffff:ffff:ffff"],["2001:1890:1362:8900::","2001:1890:1362:89ff:ffff:ffff:ffff:ffff"],["2001:1890:1362:a900::","2001:1890:1362:a9ff:ffff:ffff:ffff:ffff"],["2001:1890:13c7:8500::","2001:1890:13c7:85ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/TPSO-14/nets", "https://whois.arin.net/rest/org/TPSO-15/nets", "https://whois.arin.net/rest/org/TPSO-19/nets", "https://whois.arin.net/rest/org/TPSO-2/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Iberville Parish Sheriff's Office",
+      "City": "Plaquemine",
+      "StateProv": "LA",
+      "Country": "US",
+      "IP6": [["2001:1890:14cc:6100::","2001:1890:14cc:61ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/IPSO-1/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "Orleans Parish Sheriff's Office",
+      "City": "New Orleans",
+      "StateProv": "LA",
+      "Country": "US",
+      "IP6": [["2001:1890:1712:d800::","2001:1890:1712:d8ff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/OPS-56/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
+    },
+    {
+      "Name": "MTA Police Department",
+      "City": "New York",
+      "StateProv": "NY",
+      "Country": "US",
+      "IP6": [["2620:a5:a000::","2620:a5:a00f:ffff:ffff:ffff:ffff:ffff"]],
+      "Sources": ["https://whois.arin.net/rest/org/MTAPD/nets"],
+      "Verified": "2026-12-23",
+      "Inferred": false
     }
   ]
 }
